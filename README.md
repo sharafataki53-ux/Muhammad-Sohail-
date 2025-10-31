@@ -1,3 +1,3 @@
 # Muhammad-Sohail-
-My first day st college 
+My first day at college 
 islamiya college kasur 
